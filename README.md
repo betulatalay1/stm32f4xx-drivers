@@ -39,5 +39,4 @@ The goal of this project is to build a deep understanding of:
 ### ✅ RCC Driver
 
 
-## 📂 Repository Structure
 
