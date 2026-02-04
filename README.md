@@ -38,5 +38,3 @@ The goal of this project is to build a deep understanding of:
 ### ✅ USART Driver
 ### ✅ RCC Driver
 
-
-
